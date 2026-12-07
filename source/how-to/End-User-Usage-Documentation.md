@@ -6,12 +6,12 @@
 
 2. Click the file icon in the upper-left corner to select the desired '.stl' part file from your computer.
 ![imge|500](SelectFolderIcon.png)
-![img|500](how-to/MySTLFiles.png)
+![img|500](MySTLFiles.png)
 
 3. Once the part has loaded, it should appear on the Cura print bed.
 
 4. If an error appears indicating that the part is too large, follow steps 4a–4b before proceeding to step 5.
-![img|500](how-to/PartToBigError.png)
+![img|500](PartToBigError.png)
 4a. If a warning appears indicating that the part is too large, navigate to 'Preferences' → 'Configure Cura…' → 'Printers' → 'Add New' → UltiMaker printer → 'Add local printer' → 'Add a non-networked printer' → 'Custom' → 'Custom FFF Printer' → 'Add.' Then, under 'Machine Settings,' increase the X, Y, and Z dimensions to sufficiently large values to ensure the part fits.
 
 4b. **Delete the part** and re-add it to clear the error. Otherwise, the plugin will be unable to perform calculations later in the process.
